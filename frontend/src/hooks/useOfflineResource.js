@@ -128,3 +128,4 @@ export function useOfflineResource(cacheKey, fetcher, options = {}) {
     refetch: () => revalidate(false),
   };
 }
+

@@ -1,0 +1,1519 @@
+{
+  "nodes": [
+    {
+      "id": "end_user",
+      "label": "Arch: End User (actor)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "react_app",
+      "label": "Arch: React SPA (client)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dashboard_ui",
+      "label": "Arch: Dashboard and Timeline (client)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "finance_ui",
+      "label": "Arch: Finance Management Pages (client)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_api",
+      "label": "Arch: Auth and User APIs (api)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "finance_api",
+      "label": "Arch: Finance Resource APIs (api)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dashboard_api",
+      "label": "Arch: Dashboard and Autopilot APIs (api)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "electricity_api",
+      "label": "Arch: Electricity API (api)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "planning_service",
+      "label": "Arch: Financial Planning Service (service)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "autopilot_service",
+      "label": "Arch: Autopilot Service (service)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "triage_service",
+      "label": "Arch: Financial Triage Service (service)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "electricity_service",
+      "label": "Arch: Electricity Service (service)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "celery_worker",
+      "label": "Arch: Celery Worker (worker)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "ledger_db",
+      "label": "Arch: Ledger and Planning Tables (database)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "autopilot_db",
+      "label": "Arch: Autopilot Payment Tables (database)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "electricity_db",
+      "label": "Arch: Electricity Tables (database)",
+      "file_type": "document",
+      "source_file": "architecture.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_01_intro",
+      "label": "Chapter 1: Intro & High-Level Architecture",
+      "file_type": "document",
+      "source_file": "docs/Chapter_01_Introduction_and_Architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_02_patterns",
+      "label": "Chapter 2: System Design & Patterns",
+      "file_type": "document",
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_03_flows",
+      "label": "Chapter 3: End-to-End Request Flows",
+      "file_type": "document",
+      "source_file": "docs/Chapter_03_Complete_Request_Flows.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_04_db_schema",
+      "label": "Chapter 4: Database Design & ERD",
+      "file_type": "document",
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_05_models",
+      "label": "Chapter 5: SQLAlchemy Models",
+      "file_type": "document",
+      "source_file": "docs/Chapter_05_SQLAlchemy_Models.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_06_fastapi",
+      "label": "Chapter 6: FastAPI Core Setup",
+      "file_type": "document",
+      "source_file": "docs/Chapter_06_FastAPI_Core.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_07_pydantic",
+      "label": "Chapter 7: Pydantic Schemas & DTOs",
+      "file_type": "document",
+      "source_file": "docs/Chapter_07_Pydantic_Schemas.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_08_di",
+      "label": "Chapter 8: Dependency Injection",
+      "file_type": "document",
+      "source_file": "docs/Chapter_08_Dependency_Injection.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_09_services",
+      "label": "Chapter 9: Service Layer Architecture",
+      "file_type": "document",
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_10_celery",
+      "label": "Chapter 10: Celery Background Tasks",
+      "file_type": "document",
+      "source_file": "docs/Chapter_10_Celery_Background_Tasks.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_11_auth",
+      "label": "Chapter 11: Authentication & Authorization",
+      "file_type": "document",
+      "source_file": "docs/Chapter_11_Authentication.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_12_routes",
+      "label": "Chapter 12: API Routes Coverage",
+      "file_type": "document",
+      "source_file": "docs/Chapter_12_API_Routes.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_13_api_flow",
+      "label": "Chapter 13: Frontend-Backend API Communication",
+      "file_type": "document",
+      "source_file": "docs/Chapter_13_API_Flow_Communication.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_14_react",
+      "label": "Chapter 14: React Client Architecture",
+      "file_type": "document",
+      "source_file": "docs/Chapter_14_React_Setup.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_15_frontend_libs",
+      "label": "Chapter 15: Frontend Libraries & Axios",
+      "file_type": "document",
+      "source_file": "docs/Chapter_15_Frontend_Libraries.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_16_ui_components",
+      "label": "Chapter 16: UI Component Library",
+      "file_type": "document",
+      "source_file": "docs/Chapter_16_UI_Components.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_17_pages",
+      "label": "Chapter 17: Application Pages",
+      "file_type": "document",
+      "source_file": "docs/Chapter_17_Pages.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_18_styling",
+      "label": "Chapter 18: Tailwind Styling & Accessibility",
+      "file_type": "document",
+      "source_file": "docs/Chapter_18_Styling.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_chapter_19_devops",
+      "label": "Chapter 19: Deployment & DevOps",
+      "file_type": "document",
+      "source_file": "docs/Chapter_19_Deployment.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_commitment_vault",
+      "label": "Feature Doc: Commitment Vault Architecture",
+      "file_type": "document",
+      "source_file": "docs/Commitment_Vault_Architecture_and_Implementation_Plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_zero_app_open",
+      "label": "Feature Doc: Zero-App-Open Companion",
+      "file_type": "document",
+      "source_file": "docs/Zero_App_Open_Companion_Architecture_and_Plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_agents_rules",
+      "label": "WealthSync Design & Engineering Rules",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "doc_deployment_guide",
+      "label": "Production Deployment Guide",
+      "file_type": "document",
+      "source_file": "DEPLOYMENT.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pattern_cqrs",
+      "label": "Pattern: Command Query Responsibility Segregation",
+      "file_type": "document",
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pattern_outbox",
+      "label": "Pattern: Transactional Outbox & Idempotency",
+      "file_type": "document",
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pattern_di",
+      "label": "Pattern: FastAPI Dependency Injection Container",
+      "file_type": "document",
+      "source_file": "docs/Chapter_08_Dependency_Injection.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pattern_alembic",
+      "label": "Pattern: Alembic Database Migration Versioning",
+      "file_type": "document",
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "algorithm_safe_to_spend",
+      "label": "Algorithm: Safe-to-Spend Computation",
+      "file_type": "document",
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "algorithm_health_score",
+      "label": "Algorithm: Financial Health Score Engine",
+      "file_type": "document",
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "end_user",
+      "target": "react_app",
+      "relation": "uses_web_app",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "end_user",
+      "target": "dashboard_ui",
+      "relation": "views_financial_picture",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "end_user",
+      "target": "finance_ui",
+      "relation": "manages_finance_records",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "react_app",
+      "target": "auth_api",
+      "relation": "jwt_auth_and_profile",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_ui",
+      "target": "finance_api",
+      "relation": "resource_crud",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_ui",
+      "target": "dashboard_api",
+      "relation": "summary,_timeline,_payments",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_ui",
+      "target": "electricity_api",
+      "relation": "accounts_and_bills",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_api",
+      "target": "planning_service",
+      "relation": "calculate_allocations",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_api",
+      "target": "autopilot_service",
+      "relation": "timeline_and_payment_state",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_api",
+      "target": "triage_service",
+      "relation": "prioritized_actions",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "electricity_api",
+      "target": "electricity_service",
+      "relation": "provider_workflow",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_api",
+      "target": "ledger_db",
+      "relation": "persist_records",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "planning_service",
+      "target": "ledger_db",
+      "relation": "read_finance_data",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "autopilot_service",
+      "target": "autopilot_db",
+      "relation": "manage_payment_orders",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "electricity_service",
+      "target": "electricity_db",
+      "relation": "persist_account_bills",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "celery_worker",
+      "target": "autopilot_service",
+      "relation": "prepare_and_execute_due_orders",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_api",
+      "target": "backend_app_api_v1_auth_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_api",
+      "target": "backend_app_api_v1_users_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_api",
+      "target": "backend_app_api_v1_transactions_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_api",
+      "target": "backend_app_api_v1_budgets_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "finance_api",
+      "target": "backend_app_api_v1_bills_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_api",
+      "target": "backend_app_api_v1_dashboard_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_api",
+      "target": "backend_app_api_v1_autopilot_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "electricity_api",
+      "target": "backend_app_api_v1_electricity_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "planning_service",
+      "target": "backend_app_services_financial_planning_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "planning_service",
+      "target": "backend_app_services_budget_engine_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "autopilot_service",
+      "target": "backend_app_services_autopilot_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "autopilot_service",
+      "target": "autopilot_autopilotservice",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "triage_service",
+      "target": "backend_app_services_financial_triage_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "electricity_service",
+      "target": "backend_app_services_electricity_service_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "celery_worker",
+      "target": "backend_app_core_celery_app_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "celery_worker",
+      "target": "backend_app_tasks_bill_automation_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ledger_db",
+      "target": "backend_app_models_transaction_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ledger_db",
+      "target": "backend_app_models_budget_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ledger_db",
+      "target": "backend_app_models_bill_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "autopilot_db",
+      "target": "backend_app_models_autopilot_payment_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "autopilot_db",
+      "target": "autopilot_payment_autopilotpayment",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "electricity_db",
+      "target": "backend_app_models_electricity_account_py",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "react_app",
+      "target": "frontend_src_app_jsx",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "react_app",
+      "target": "frontend_src_main_jsx",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_ui",
+      "target": "frontend_src_services_autopilot_js",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "dashboard_ui",
+      "target": "frontend_src_hooks_usedailysafetospend_js",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_01_intro",
+      "target": "react_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_01_Introduction_and_Architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_01_intro",
+      "target": "dashboard_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_01_Introduction_and_Architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_01_intro",
+      "target": "finance_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_01_Introduction_and_Architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_02_patterns",
+      "target": "planning_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_02_patterns",
+      "target": "triage_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_03_flows",
+      "target": "auth_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_03_Complete_Request_Flows.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_03_flows",
+      "target": "dashboard_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_03_Complete_Request_Flows.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_03_flows",
+      "target": "finance_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_03_Complete_Request_Flows.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_04_db_schema",
+      "target": "ledger_db",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_04_db_schema",
+      "target": "autopilot_db",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_05_models",
+      "target": "backend_app_models_user_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_05_SQLAlchemy_Models.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_05_models",
+      "target": "backend_app_models_transaction_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_05_SQLAlchemy_Models.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_06_fastapi",
+      "target": "backend_app_main_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_06_FastAPI_Core.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_06_fastapi",
+      "target": "backend_app_core_config_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_06_FastAPI_Core.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_07_pydantic",
+      "target": "backend_app_schemas_auth_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_07_Pydantic_Schemas.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_07_pydantic",
+      "target": "backend_app_schemas_transaction_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_07_Pydantic_Schemas.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_08_di",
+      "target": "backend_app_api_deps_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_08_Dependency_Injection.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_09_services",
+      "target": "autopilot_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_09_services",
+      "target": "planning_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_09_services",
+      "target": "triage_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_10_celery",
+      "target": "celery_worker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_10_Celery_Background_Tasks.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_10_celery",
+      "target": "backend_app_tasks_bill_automation_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_10_Celery_Background_Tasks.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_11_auth",
+      "target": "auth_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_11_Authentication.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_11_auth",
+      "target": "backend_app_core_security_py",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_11_Authentication.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_12_routes",
+      "target": "finance_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_12_API_Routes.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_12_routes",
+      "target": "dashboard_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_12_API_Routes.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_13_api_flow",
+      "target": "react_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_13_API_Flow_Communication.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_13_api_flow",
+      "target": "finance_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_13_API_Flow_Communication.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_14_react",
+      "target": "react_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_14_React_Setup.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_14_react",
+      "target": "frontend_src_app_jsx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_14_React_Setup.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_15_frontend_libs",
+      "target": "frontend_src_lib_api_js",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_15_Frontend_Libraries.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_16_ui_components",
+      "target": "react_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_16_UI_Components.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_17_pages",
+      "target": "frontend_src_pages_landing_jsx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_17_Pages.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_chapter_17_pages",
+      "target": "frontend_src_pages_login_jsx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_17_Pages.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_commitment_vault",
+      "target": "autopilot_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Commitment_Vault_Architecture_and_Implementation_Plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_commitment_vault",
+      "target": "autopilot_db",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Commitment_Vault_Architecture_and_Implementation_Plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_zero_app_open",
+      "target": "dashboard_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Zero_App_Open_Companion_Architecture_and_Plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_zero_app_open",
+      "target": "celery_worker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Zero_App_Open_Companion_Architecture_and_Plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_agents_rules",
+      "target": "react_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "doc_deployment_guide",
+      "target": "celery_worker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DEPLOYMENT.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_cqrs",
+      "target": "finance_api",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_cqrs",
+      "target": "dashboard_api",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_outbox",
+      "target": "autopilot_service",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_outbox",
+      "target": "autopilot_db",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_02_System_Design_Patterns.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_di",
+      "target": "backend_app_api_deps_py",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_08_Dependency_Injection.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_alembic",
+      "target": "ledger_db",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_alembic",
+      "target": "autopilot_db",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pattern_alembic",
+      "target": "electricity_db",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_04_Database_Schema.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "algorithm_safe_to_spend",
+      "target": "planning_service",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "algorithm_safe_to_spend",
+      "target": "dashboard_ui",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "algorithm_health_score",
+      "target": "planning_service",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "algorithm_health_score",
+      "target": "triage_service",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/Chapter_09_Service_Layer.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_dashboard_summary_flow",
+      "label": "Flow: Dashboard Financial Summary & Safe-to-Spend",
+      "nodes": [
+        "end_user",
+        "react_app",
+        "dashboard_ui",
+        "dashboard_api",
+        "planning_service",
+        "triage_service"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json"
+    },
+    {
+      "id": "hyperedge_autopilot_execution_pipeline",
+      "label": "Pipeline: Autopilot Order Preparation & Execution",
+      "nodes": [
+        "celery_worker",
+        "dashboard_api",
+        "autopilot_service",
+        "autopilot_db",
+        "ledger_db"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json"
+    },
+    {
+      "id": "hyperedge_auth_lifecycle",
+      "label": "Subsystem: Authentication & User Lifecycle",
+      "nodes": [
+        "end_user",
+        "react_app",
+        "auth_api",
+        "doc_chapter_11_auth"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Chapter_11_Authentication.md"
+    },
+    {
+      "id": "hyperedge_electricity_billing",
+      "label": "Subsystem: Electricity Account & Bill Automation",
+      "nodes": [
+        "finance_ui",
+        "electricity_api",
+        "electricity_service",
+        "electricity_db"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json"
+    },
+    {
+      "id": "hyperedge_financial_ledger_crud",
+      "label": "Subsystem: Financial Ledger Resource Management",
+      "nodes": [
+        "end_user",
+        "finance_ui",
+        "finance_api",
+        "ledger_db",
+        "pattern_cqrs"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "architecture.json"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
